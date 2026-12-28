@@ -1,0 +1,23 @@
+{
+  "timezone": "America/Chicago",
+  "min_extraction_confidence": 0.85,
+  "max_stock_age_hours": 24,
+  "max_export_age_hours": 36,
+  "duplicate_window_hours": 24,
+  "tiers": [
+    {
+      "name": "vp_sales",
+      "approver_role": "vp_sales",
+      "match_customer_region": false,
+      "discount_over_pct": 25,
+      "net_total_from": null
+    },
+    {
+      "name": "regional_manager",
+      "approver_role": "regional_manager",
+      "match_customer_region": true,
+      "discount_over_pct": 15,
+      "net_total_from": 25000
+    }
+  ]
+}

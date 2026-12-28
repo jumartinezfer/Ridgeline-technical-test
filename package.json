@@ -1,0 +1,26 @@
+{
+  "name": "ridgeline-quote-approvals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "tsx --disable-warning=ExperimentalWarning src/server.ts",
+    "process": "tsx --disable-warning=ExperimentalWarning src/process.ts",
+    "process:outage": "tsx --disable-warning=ExperimentalWarning src/process-outage.ts",
+    "test": "tsx --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
